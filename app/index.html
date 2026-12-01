@@ -12,7 +12,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Gastos">
-  <script type="module" crossorigin src="./assets/index-Cm2QAykq.js"></script>
+  <script type="module" crossorigin src="./assets/index-CwDOFUWE.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-arXiv1Dp.css">
 </head>
 <body>
@@ -77,6 +77,7 @@
       <div class="k">Queda en efectivo</div>
       <div class="v num" id="billLeft">0,00 UYU</div>
       <div class="sub num" id="billSub">Elegí la categoría Retiro cajero cuando saques plata</div>
+      <button type="button" class="link" id="btnCash">Actualizar efectivo</button>
     </div>
     <div id="cards" style="display:contents"></div>
   </section>
@@ -160,6 +161,16 @@
     <div class="tbl-wrap"><table class="cmp heat" id="heat"></table></div>
   </section>
 </div>
+
+<dialog id="cashDlg">
+  <form id="cashForm" class="stack">
+    <h2 style="font-family:var(--display);margin:0;font-size:1.15rem">Efectivo</h2>
+    <div class="field"><label for="cashIn">Efectivo que tenés hoy</label><input class="text num" id="cashIn" inputmode="decimal" placeholder="Contá la plata de la billetera"></div>
+    <p class="hint">Desde acá, los retiros de cajero se suman y los gastos en efectivo se descuentan solos.</p>
+    <p class="err" id="cashErr" hidden></p>
+    <div class="actions"><button type="button" class="ghost" id="cancelCash">Cancelar</button><button type="submit" class="primary" style="padding:9px 16px">Guardar</button></div>
+  </form>
+</dialog>
 
 <dialog id="dlg">
   <form id="cardForm" class="stack">
